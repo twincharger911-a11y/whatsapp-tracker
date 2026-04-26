@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp Tracker Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fab fa-whatsapp"></i> WhatsApp Tracker</h1>
+            <div class="status" id="status">Disconnected</div>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number" id="totalMessages">0</div>
+                <div class="stat-label">Total Messages</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="activeChats">0</div>
+                <div class="stat-label">Active Chats</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="onlineTime">00:00:00</div>
+                <div class="stat-label">Online Time</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="todayMessages">0</div>
+                <div class="stat-label">Today's Messages</div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="connectBtn" class="btn-primary">
+                <i class="fas fa-link"></i> Connect WhatsApp
+            </button>
+            <button id="exportBtn" class="btn-secondary" disabled>
+                <i class="fas fa-download"></i> Export Data
+            </button>
+            <button id="clearBtn" class="btn-danger" disabled>
+                <i class="fas fa-trash"></i> Clear Data
+            </button>
+        </div>
+
+        <div class="chat-list" id="chatList">
+            <h3>Recent Chats</h3>
+            <div class="no-chats">Connect WhatsApp to see chats</div>
+        </div>
+
+        <div class="message-timeline" id="messageTimeline">
+            <h3>Message Timeline</h3>
+            <div class="no-data">No messages yet</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
